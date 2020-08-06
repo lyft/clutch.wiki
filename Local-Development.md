@@ -1,5 +1,3 @@
-# Local Development
-
 ## Docker development and Kubernetes
 When developing and running locally in docker, `clutch` depends on the
 presence of a `kubeconfig` to bootstrap its self with Kubernetes clusters to
